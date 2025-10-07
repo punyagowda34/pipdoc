@@ -14,7 +14,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo "Checking out code..."
-                git branch: 'main', url: 'https://github.com/your-username/myapp.git'
+                git branch: 'main', url: 'https://github.com/punyagowda34/pipdoc.git'
             }
         }
 
